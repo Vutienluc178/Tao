@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Công Cụ Thiết Kế Bài Giảng Infographic Tích Cực</title>
+    <style>
+        /* CSS để giao diện FormPT rõ ràng và dễ nhìn */
+        body { font-family: 'Arial', sans-serif; line-height: 1.6; padding: 20px; background-color: #f4f7f9; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        h1 { color: #007bff; text-align: center; }
+        .form-group { margin-bottom: 20px; padding: 15px; border: 1px solid #ddd; border-radius: 5px; background-color: #ffffff; }
+        label { display: block; margin-bottom: 8px; font-weight: bold; color: #333; }
+        select, textarea, input[type="text"] { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; }
+        textarea { resize: vertical; min-height: 100px; }
+        .button-submit { background-color: #28a745; color: white; padding: 12px 20px; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; width: 100%; }
+        .section-title { color: #007bff; border-bottom: 2px solid #007bff; padding-bottom: 5px; margin-bottom: 15px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📝 Thiết Kế Bài Giảng Infographic Tích Cực</h1>
+    
+    <form id="infographicForm">
+        
+        <div class="form-group">
+            <h2 class="section-title">1. Nội Dung Cốt Lõi & Mục Tiêu Bài Học</h2>
+            <label for="lessonContent">Nội dung cốt lõi của bài học (dữ liệu, khái niệm chính):</label>
+            <textarea id="lessonContent" name="lessonContent" required placeholder="Nhập tóm tắt các điểm cần trình bày trên Infographic..."></textarea>
+            
+            [span_0](start_span)[span_1](start_span)<label for="learningObjective">Mục tiêu chính của bài học (Chọn 1 nhóm - Dựa trên tài liệu bạn cung cấp[span_0](end_span)[span_1](end_span)):</label>
+            <select id="learningObjective" name="learningObjective" required>
+                <option value="">-- Chọn Mục tiêu --</option>
+                [span_2](start_span)<option value="gioi_thieu_khoi_dong">Nhóm 1: Giới thiệu – Khởi động (Kích hoạt kiến thức nền, Tạo hứng thú[span_2](end_span))</option>
+                [span_3](start_span)<option value="kien_thuc_hieu_bai">Nhóm 2: Kiến thức – Hiểu bài (Hiểu khái niệm, Ghi nhớ thông tin, So sánh – phân biệt[span_3](end_span))</option>
+                [span_4](start_span)<option value="ky_nang">Nhóm 3: Kỹ năng (Rèn kỹ năng phân tích, Phát triển tư duy logic[span_4](end_span))</option>
+                [span_5](start_span)<option value="ung_dung_thuc_hanh">Nhóm 4: Ứng dụng – Thực hành (Vận dụng vào thực tế, Giải quyết vấn đề đơn giản[span_5](end_span))</option>
+                [span_6](start_span)<option value="danh_gia_kiem_tra">Nhóm 5: Đánh giá – Kiểm tra (Tự đánh giá, Củng cố cuối bài[span_6](end_span))</option>
+                [span_7](start_span)<option value="nang_luc_pham_chat">Nhóm 6: Năng lực – Phẩm chất (Phát triển tư duy sáng tạo, Nuôi dưỡng tình yêu thiên nhiên[span_7](end_span))</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <h2 class="section-title">2. [span_8](start_span)Phong Cách Thiết Kế (Tích hợp Phương pháp Dạy học[span_8](end_span))</h2>
+            [span_9](start_span)<label for="infographicStyle">Phong cách Infographic (Dựa trên đối tượng/nội dung[span_9](end_span)):</label>
+            <select id="infographicStyle" name="infographicStyle" required>
+                <option value="">-- Chọn Phong cách Thiết kế --</option>
+                <optgroup label="🌈 Mầm Non / Tiểu Học">
+                    <option value="cartoon">Cartoon / Hoạt hình</option>
+                    <option value="chibi">Chibi</option>
+                    <option value="pastel">Pastel nhẹ nhàng</option>
+                    <option value="paper_cut">Paper cut (giấy cắt)</option>
+                </optgroup>
+                <optgroup label="🎨 Minh Họa – Mĩ Thuật">
+                    <option value="flat_design">Flat design</option>
+                    <option value="minimalist">Minimalist / Tối giản</option>
+                    <option value="geometric">Geometric style</option>
+                    <option value="comic_style">Comic style</option>
+                    <option value="retro_vintage">Retro / Vintage</option>
+                </optgroup>
+                <optgroup label="🔬 Khoa Học – Giáo Dục">
+                    <option value="scientific_illustration">Scientific illustration</option>
+                    <option value="biology_diagram">Biology diagram / Anatomy style</option>
+                    <option value="academic_clean">Academic clean / Hàn lâm</option>
+                    <option value="chalk_style">School board chalk style (bảng phấn)</option>
+                </optgroup>
+                <optgroup label="✨ Hiện Đại – Chuyên Nghiệp">
+                    <option value="corporate_clean">Corporate clean</option>
+                    <option value="dashboard">Infographic dashboard</option>
+                    <option value="elegant_minimal">Elegant minimal</option>
+                    <option value="futuristic">Futuristic / Neo-modern</option>
+                </optgroup>
+                <optgroup label="🎭 Sáng Tạo – Đặc Biệt">
+                    <option value="pixel_art">Pixel art</option>
+                    <option value="cyberpunk">Cyberpunk / Steampunk</option>
+                    <option value="3d_pixar">3D Pixar-style / 3D Disney-style</option>
+                </optgroup>
+            </select>
+            
+            [span_10](start_span)<label for="emotionalTone">Tông/Cảm xúc mong muốn (Hỗ trợ tâm lý học sinh[span_10](end_span)):</label>
+            <select id="emotionalTone" name="emotionalTone" required>
+                <option value="">-- Chọn Tông Cảm xúc --</option>
+                <optgroup label="🌈 Dễ thương – Tích cực">
+                    <option value="vui_tuoi">Vui tươi, Hài hước, Thân thiện</option>
+                    <option value="nang_dong">Năng động, Tươi sáng, Ấm áp</option>
+                </optgroup>
+                <optgroup label="🎨 Trung tính – Chuyên nghiệp">
+                    <option value="ro_rang_khoa_hoc">Rõ ràng, Khoa học, Minh bạch</option>
+                    [span_11](start_span)<option value="toi_gian_sach_se">Tối giản, Sạch sẽ, Tập trung[span_11](end_span)</option>
+                </optgroup>
+                <optgroup label="✨ Sáng tạo – Nghệ thuật">
+                    <option value="bay_bong_mong_mo">Bay bổng, Mộng mơ, Truyền cảm hứng</option>
+                </optgroup>
+                <optgroup label="🔥 Mạnh mẽ – Nổi bật">
+                    [span_12](start_span)<option value="manh_me_ca_tinh">Mạnh mẽ, Cá tính, Táo bạo[span_12](end_span)</option>
+                </optgroup>
+                <optgroup label="🧠 Học thuật – Khoa học">
+                    [span_13](start_span)<option value="logic_nghiem_tuc">Logic, Hệ thống, Chuyên sâu[span_13](end_span)</option>
+                </optgroup>
+            </select>
+            
+            [span_14](start_span)<label for="specialProperty">Tính chất đặc biệt (Dùng cho chủ đề cụ thể[span_14](end_span)):</label>
+            <select id="specialProperty" name="specialProperty">
+                <option value="">-- Không bắt buộc --</option>
+                <option value="storytelling">Kể chuyện (Storytelling)</option>
+                <option value="easy_access">Dễ tiếp cận</option>
+                <option value="nature_friendly">Tự nhiên / Thân thiện với môi trường (Eco style)</option>
+                <option value="vui_hoc">Vui học</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <h2 class="section-title">3. Yêu Cầu Kết Quả</h2>
+            <label for="outputRequirement">Yêu cầu chi tiết khác (Ví dụ: Số lượng ý chính, màu chủ đạo, đối tượng học sinh cụ thể...):</label>
+            <textarea id="outputRequirement" name="outputRequirement" placeholder="Ví dụ: Chỉ 5 ý chính. Màu chủ đạo là xanh dương. Phù hợp học sinh lớp 3..."></textarea>
+        </div>
+        
+        <button type="submit" class="button-submit">Tạo Yêu Cầu Infographic</button>
+    </form>
+    
+    <script>
+        // JavaScript để xử lý form và tạo Prompt
+        document.getElementById('infographicForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            // Lấy dữ liệu đã chọn/nhập
+            const content = document.getElementById('lessonContent').value;
+            const objective = document.getElementById('learningObjective').options[document.getElementById('learningObjective').selectedIndex].text;
+            const style = document.getElementById('infographicStyle').options[document.getElementById('infographicStyle').selectedIndex].text;
+            const tone = document.getElementById('emotionalTone').options[document.getElementById('emotionalTone').selectedIndex].text;
+            const property = document.getElementById('specialProperty').options[document.getElementById('specialProperty').selectedIndex].text;
+            const requirement = document.getElementById('outputRequirement').value;
+
+            // Xây dựng Prompt tổng hợp
+            const prompt = `YÊU CẦU TẠO INFOGRAPHIC DẠNG BÀI GIẢNG:
+
+            ---
+            **NỘI DUNG CỐT LÕI (Content):** ${content}
+            
+            **MỤC TIÊU BÀI HỌC (Objective - Hỗ trợ PP Dạy học Tích cực):** ${objective}
+            
+            **PHONG CÁCH THIẾT KẾ (Style):** ${style}
+            
+            **TÔNG CẢM XÚC/TÍNH CHẤT (Tone/Property - Hỗ trợ tâm lý và phương pháp):** - Tông cảm xúc: ${tone}
+            - Tính chất đặc biệt: ${property.trim() === '-- Không bắt buộc --' ? 'Không' : property}
+            
+            **YÊU CẦU CHI TIẾT KHÁC:** ${requirement || 'Không có yêu cầu chi tiết khác.'}
+            ---
+
+            Sử dụng các yếu tố này để thiết kế Infographic.`;
+
+            // Hiển thị Prompt để sao chép
+            alert('Đã tạo thành công Yêu cầu (Prompt) Infographic:\n\n' + prompt + '\n\n*** Vui lòng sao chép nội dung này để sử dụng với công cụ AI hoặc gửi cho Designer. ***');
+            console.log(prompt);
+        });
+    </script>
+</div>
+
+</body>
+</html>
